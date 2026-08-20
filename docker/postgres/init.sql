@@ -1,0 +1,3 @@
+CREATE DATABASE vessel_db;
+CREATE DATABASE berth_db;
+CREATE DATABASE cargo_db;

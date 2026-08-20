@@ -1,0 +1,54 @@
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Root scratch file ###
+src/
+
+### Docker volumes ###
+docker/postgres/data/
+docker/mongodb/data/
+docker/redis/data/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Local environment & test artifacts ###
+.env
+.k6-output/
+k6/results/
+
+### Port UI ###
+port-ui/node_modules/
+port-ui/dist/
+
+docs/INTERVIEW_GUIDE.md

@@ -1,0 +1,24 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  - job_name: "spring-boot"
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets:
+          - "service-registry:8761"
+          - "api-gateway:8080"
+          - "vessel-service:8081"
+          - "berth-service:8082"
+          - "cargo-service:8083"
+          - "notification-service:8084"
+    relabel_configs:
+      - source_labels: [__address__]
+        regex: "(\\w+):\\d+"
+        target_label: service
+        replacement: "${1}"
